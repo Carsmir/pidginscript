@@ -1,0 +1,11 @@
+gist This test checks variable scoping and complex web macros
+make makeMoney = 7500;
+make headingElement = checkWeb("status-text");
+
+work verifyFunds() {
+    if (makeMoney pass 5000) {
+        changeGbedu(headingElement, "True Parser handles variables smoothly!");
+    }
+}
+
+verifyFunds();

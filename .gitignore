@@ -1,0 +1,7 @@
+node_modules/
+examples/*.js
+*.js
+!bin/pidgin.js
+!src/lexer.js
+!src/parser.js
+.DS_Store
